@@ -1,0 +1,9 @@
+
+.venv/
+__pycache__/
+*.pyc
+selenium-instagram-profile/
+followers.txt
+following.txt
+instagram_analysis.csv
+.env
